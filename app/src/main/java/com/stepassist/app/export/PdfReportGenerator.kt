@@ -16,6 +16,7 @@ import java.util.Locale
 
 object PdfReportGenerator {
 
+    @Suppress("UNUSED_PARAMETER")
     fun generatePdfReport(
         context: Context,
         walk: WalkEntity,
