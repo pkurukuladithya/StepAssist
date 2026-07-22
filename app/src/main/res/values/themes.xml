@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Application Theme -->
+    <style name="Theme.StepAssist" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Brand Color -->
+        <item name="colorPrimary">@color/fuchsia_primary</item>
+        <item name="colorPrimaryVariant">@color/fuchsia_primary_dark</item>
+        <item name="colorOnPrimary">@color/background_light</item>
+        <item name="colorSecondary">@color/fuchsia_accent</item>
+        <item name="colorOnSecondary">@color/background_light</item>
+        
+        <!-- Status & Navigation Bars -->
+        <item name="android:statusBarColor">@color/fuchsia_primary_dark</item>
+        <item name="android:navigationBarColor">@color/background_light</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/background_light</item>
+
+        <!-- Rounded Corner Shape Theme -->
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.StepAssist.Card</item>
+    </style>
+
+    <style name="ShapeAppearance.StepAssist.Card" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Widget.StepAssist.Card" parent="Widget.Material3.Card.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/surface_card</item>
+    </style>
+
+    <style name="Widget.StepAssist.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">24dp</item>
+        <item name="backgroundTint">@color/fuchsia_primary</item>
+    </style>
+</resources>

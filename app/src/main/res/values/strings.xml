@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StepAssist</string>
+    <string name="tagline">Your Smart Walking Companion</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_walk">Walk</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="greeting_morning">Good Morning!</string>
+    <string name="greeting_afternoon">Good Afternoon!</string>
+    <string name="greeting_evening">Good Evening!</string>
+    <string name="daily_goal_sub">Let\'s make today count</string>
+    <string name="todays_summary">Today\'s Summary</string>
+    <string name="todays_walks">Walks</string>
+    <string name="todays_distance">Distance</string>
+    <string name="todays_steps">Steps</string>
+    <string name="todays_calories">Calories</string>
+    <string name="start_new_walk">Start New Walk</string>
+    <string name="recent_walks">Recent Walks</string>
+    <string name="view_all">View All</string>
+
+    <!-- Start Walk -->
+    <string name="walk_details">Walk Details</string>
+    <string name="walk_name_hint">Walk Name (e.g. Morning Exercise)</string>
+    <string name="destination_hint">Destination (Optional)</string>
+    <string name="weather_hint">Weather (Optional)</string>
+    <string name="notes_hint">Notes (Optional)</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="tips_title">Tips</string>
+    <string name="tips_content">Keep your phone in hand or pocket for best results.</string>
+
+    <!-- Live Recording -->
+    <string name="duration">Duration</string>
+    <string name="current_speed">Current Speed</string>
+    <string name="avg_speed">Avg Speed</string>
+    <string name="current_pace">Current Pace</string>
+    <string name="gps_accuracy">GPS Accuracy</string>
+    <string name="battery">Battery</string>
+    <string name="recording">Recording</string>
+    <string name="paused">Paused</string>
+    <string name="live_graphs">Live Graphs</string>
+    <string name="speed">Speed</string>
+    <string name="acceleration">Acceleration</string>
+    <string name="elevation">Elevation</string>
+    <string name="cadence">Cadence</string>
+    <string name="finish_walk">Finish Walk</string>
+
+    <!-- Walk Summary -->
+    <string name="walk_summary">Walk Summary</string>
+    <string name="motion_analysis">Motion Analysis</string>
+    <string name="route_analysis">Route Analysis</string>
+    <string name="timeline">Timeline</string>
+    <string name="route_replay">Route Replay</string>
+    <string name="export_options">Export Options</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_pdf">Export PDF Report</string>
+    <string name="export_gpx">Export GPX</string>
+    <string name="export_json">Export JSON</string>
+    <string name="view_detailed_analysis">View Detailed Analysis</string>
+
+    <!-- Motion Metrics -->
+    <string name="avg_acceleration">Avg Acceleration</string>
+    <string name="max_acceleration">Max Acceleration</string>
+    <string name="avg_step_frequency">Avg Step Frequency</string>
+    <string name="peak_step_frequency">Peak Step Frequency</string>
+    <string name="movement_stability">Movement Stability</string>
+    <string name="motion_smoothness">Motion Smoothness</string>
+
+    <!-- Route Metrics -->
+    <string name="total_gps_points">Total GPS Points</string>
+    <string name="highest_elevation">Highest Elevation</string>
+    <string name="lowest_elevation">Lowest Elevation</string>
+    <string name="elevation_gain">Elevation Gain</string>
+    <string name="avg_gps_accuracy">Average GPS Accuracy</string>
+
+    <!-- History -->
+    <string name="walk_history">Walk History (Stored Locally)</string>
+    <string name="search_walks">Search walks...</string>
+    <string name="no_walks_found">No walks recorded yet</string>
+    <string name="delete_walk">Delete Walk</string>
+    <string name="rename_walk">Rename Walk</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="sampling_rate">Sensor Sampling Rate</string>
+    <string name="units">Units System</string>
+    <string name="notifications">Live Foreground Notification</string>
+    <string name="auto_pause">Auto Pause when Stationary</string>
+    <string name="gps_mode">GPS Accuracy Mode</string>
+    <string name="metric">Metric (km, m, km/h)</string>
+    <string name="imperial">Imperial (mi, ft, mph)</string>
+</resources>
